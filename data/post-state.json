@@ -84,8 +84,13 @@
       "id": "aircon-10jou-choose__question-hook",
       "articleSlug": "aircon-10jou-choose",
       "postedAt": "2026-11-29T17:28:14.390Z"
+    },
+    {
+      "id": "not-cooling__quick-answer",
+      "articleSlug": "not-cooling",
+      "postedAt": "2026-11-30T22:03:56.186Z"
     }
   ],
-  "cursor": 169,
-  "lastRunAt": "2026-11-29T17:28:14.390Z"
+  "cursor": 170,
+  "lastRunAt": "2026-11-30T22:03:56.186Z"
 }
