@@ -94,8 +94,13 @@
       "id": "aircon-10jou-choose__safe-check",
       "articleSlug": "aircon-10jou-choose",
       "postedAt": "2026-12-02T06:36:42.446Z"
+    },
+    {
+      "id": "water-leak__risk-warning",
+      "articleSlug": "water-leak",
+      "postedAt": "2026-12-03T11:01:47.415Z"
     }
   ],
-  "cursor": 171,
-  "lastRunAt": "2026-12-02T06:36:42.446Z"
+  "cursor": 172,
+  "lastRunAt": "2026-12-03T11:01:47.415Z"
 }
