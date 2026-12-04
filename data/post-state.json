@@ -99,8 +99,13 @@
       "id": "water-leak__risk-warning",
       "articleSlug": "water-leak",
       "postedAt": "2026-12-03T11:01:47.415Z"
+    },
+    {
+      "id": "strange-noise__safe-check",
+      "articleSlug": "strange-noise",
+      "postedAt": "2026-12-04T17:46:00.622Z"
     }
   ],
-  "cursor": 172,
-  "lastRunAt": "2026-12-03T11:01:47.415Z"
+  "cursor": 173,
+  "lastRunAt": "2026-12-04T17:46:00.622Z"
 }
