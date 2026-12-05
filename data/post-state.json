@@ -104,8 +104,13 @@
       "id": "strange-noise__safe-check",
       "articleSlug": "strange-noise",
       "postedAt": "2026-12-04T17:46:00.622Z"
+    },
+    {
+      "id": "call-contractor__quick-answer",
+      "articleSlug": "call-contractor",
+      "postedAt": "2026-12-05T17:48:23.681Z"
     }
   ],
-  "cursor": 173,
-  "lastRunAt": "2026-12-04T17:46:00.622Z"
+  "cursor": 174,
+  "lastRunAt": "2026-12-05T17:48:23.681Z"
 }
