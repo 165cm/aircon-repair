@@ -1,34 +1,34 @@
 {
   "meta": {
     "siteUrl": "sc-domain:aircon-hokenshitsu.com",
-    "startDate": "2026-11-02",
-    "endDate": "2026-11-29",
-    "fetchedAt": "2026-12-01T09:44:19.828Z",
-    "generatedAt": "2026-12-01T09:44:19.889Z",
+    "startDate": "2026-11-09",
+    "endDate": "2026-12-06",
+    "fetchedAt": "2026-12-08T06:59:30.479Z",
+    "generatedAt": "2026-12-08T06:59:30.705Z",
     "minImpressions": 20,
     "articleCount": 31,
     "ideaCount": 2
   },
   "ideas": [
     {
-      "type": "rewrite",
-      "query": "elpa エアコンリモコン 反応 しない",
-      "impressions": 33,
-      "clicks": 2,
-      "ctr": 0.0606,
-      "position": 7.42,
-      "matchedSlug": "remote-not-working",
-      "matchedUrl": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
-      "suggestedCategory": "symptom",
-      "score": 31
-    },
-    {
       "type": "new",
       "query": "エアコン ldk",
-      "impressions": 22,
+      "impressions": 31,
+      "clicks": 2,
+      "ctr": 0.0645,
+      "position": 6.52,
+      "suggestedCategory": "symptom",
+      "score": 44
+    },
+    {
+      "type": "rewrite",
+      "query": "elpa エアコンリモコン 反応 しない",
+      "impressions": 32,
       "clicks": 1,
-      "ctr": 0.0455,
-      "position": 7.41,
+      "ctr": 0.0313,
+      "position": 7.97,
+      "matchedSlug": "remote-not-working",
+      "matchedUrl": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
       "suggestedCategory": "symptom",
       "score": 31
     }

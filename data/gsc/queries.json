@@ -1,80 +1,94 @@
 {
   "meta": {
     "siteUrl": "sc-domain:aircon-hokenshitsu.com",
-    "startDate": "2026-11-02",
-    "endDate": "2026-11-29",
-    "fetchedAt": "2026-12-01T09:44:19.828Z"
+    "startDate": "2026-11-09",
+    "endDate": "2026-12-06",
+    "fetchedAt": "2026-12-08T06:59:30.479Z"
   },
   "rows": [
     {
-      "query": "elpa エアコンリモコン 反応 しない",
-      "clicks": 2,
-      "impressions": 33,
-      "ctr": 0.0606,
-      "position": 7.42
-    },
-    {
       "query": "エアコン 冷えない",
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 55,
       "ctr": 0,
-      "position": 41.04
+      "position": 37.84
+    },
+    {
+      "query": "elpa エアコンリモコン 反応 しない",
+      "clicks": 1,
+      "impressions": 32,
+      "ctr": 0.0313,
+      "position": 7.97
     },
     {
       "query": "エアコン ldk",
-      "clicks": 1,
-      "impressions": 22,
-      "ctr": 0.0455,
-      "position": 7.41
+      "clicks": 2,
+      "impressions": 31,
+      "ctr": 0.0645,
+      "position": 6.52
+    },
+    {
+      "query": "冷房 冷えない",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 65.44
+    },
+    {
+      "query": "エアコン 仕組み",
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 43.17
     },
     {
       "query": "ldk エアコン",
       "clicks": 0,
       "impressions": 18,
       "ctr": 0,
-      "position": 10.06
-    },
-    {
-      "query": "冷房 冷えない",
-      "clicks": 0,
-      "impressions": 18,
-      "ctr": 0,
-      "position": 68.11
-    },
-    {
-      "query": "ダイキン s225ates w 口コミ",
-      "clicks": 0,
-      "impressions": 14,
-      "ctr": 0,
-      "position": 8.43
-    },
-    {
-      "query": "エアコン ベッド 位置 6畳",
-      "clicks": 0,
-      "impressions": 13,
-      "ctr": 0,
-      "position": 8.46
-    },
-    {
-      "query": "エアコン 仕組み",
-      "clicks": 0,
-      "impressions": 12,
-      "ctr": 0,
-      "position": 45.25
-    },
-    {
-      "query": "エアコン室外機 防 振 ゴム おすすめ",
-      "clicks": 0,
-      "impressions": 11,
-      "ctr": 0,
-      "position": 11.09
+      "position": 9.22
     },
     {
       "query": "エアコン ドレンホース 掃除",
       "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 24.87
+    },
+    {
+      "query": "エアコン ベッド 位置 6畳",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 8.07
+    },
+    {
+      "query": "エアコン室外機 防 振 ゴム おすすめ",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 11.17
+    },
+    {
+      "query": "エアコン 冷え ない",
+      "clicks": 0,
       "impressions": 10,
       "ctr": 0,
-      "position": 30.9
+      "position": 65.4
+    },
+    {
+      "query": "エアコン 冷房 効かない",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 24.44
+    },
+    {
+      "query": "エアコン 構造",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 36.22
     },
     {
       "query": "ドレン 配管 とは",
@@ -84,11 +98,39 @@
       "position": 13
     },
     {
-      "query": "エアコン 昔",
+      "query": "昔のエアコン",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 12.33
+    },
+    {
+      "query": "インバーターエアコン いつから",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 7.86
+    },
+    {
+      "query": "エアコン畳数 早見表",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 10.43
+    },
+    {
+      "query": "6畳 ベッド 配置 エアコン",
       "clicks": 0,
       "impressions": 6,
       "ctr": 0,
-      "position": 17.5
+      "position": 8.83
+    },
+    {
+      "query": "エアコン 水漏れ",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 32.83
     },
     {
       "query": "ドレンホース 掃除",
@@ -98,25 +140,11 @@
       "position": 17
     },
     {
-      "query": "ldk 20畳 吹き抜け エアコン",
+      "query": "エアコン昔",
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
-      "position": 10.2
-    },
-    {
-      "query": "エアコン 構造",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 39.4
-    },
-    {
-      "query": "昔のエアコン",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 14.8
+      "position": 12.8
     },
     {
       "query": "排水管付きエアコン 見分け方",
@@ -126,25 +154,25 @@
       "position": 1.25
     },
     {
-      "query": "6畳 ベッド 配置 エアコン",
+      "query": "elpa リモコン 反応 しない",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 9.25
+      "position": 9.75
     },
     {
-      "query": "インバーターエアコン いつから",
+      "query": "ldk 20畳 吹き抜け エアコン",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 8.75
+      "position": 9.5
     },
     {
-      "query": "エアコン 冷房 効かない",
+      "query": "エアコン 涼しくならない",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 31
+      "position": 28
     },
     {
       "query": "エアコン 隠蔽配管 見分け方",
@@ -154,18 +182,18 @@
       "position": 31
     },
     {
-      "query": "エアコンドレンホース 掃除",
+      "query": "エアコンを買い替えると電気代は変わる？",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 14.5
+      "position": 2
     },
     {
-      "query": "ドレンホースクリーナー おすすめ",
-      "clicks": 1,
-      "impressions": 3,
-      "ctr": 0.3333,
-      "position": 7.67
+      "query": "室外機 防振ゴム",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 11.75
     },
     {
       "query": "エアコン リモコン 壊れた",
@@ -175,60 +203,74 @@
       "position": 63.67
     },
     {
-      "query": "エアコン 日本 いつから",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 14.33
-    },
-    {
-      "query": "エアコン 歴史",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 21.67
-    },
-    {
-      "query": "エアコンを買い替えると電気代は変わる？",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 2
-    },
-    {
-      "query": "エアコン昔",
+      "query": "エアコン 昔",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
       "position": 14.67
     },
     {
-      "query": "エアコン畳数 早見表",
+      "query": "エアコン 歴史 年表",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 10
+      "position": 1
     },
     {
-      "query": "ドレンホース どこにある",
+      "query": "エアコン 防振ゴム",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 20.67
+    },
+    {
+      "query": "エアコン 音がする",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 26.67
+    },
+    {
+      "query": "エアコンドレンホース 掃除",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 18.33
+    },
+    {
+      "query": "キッチン エアコンおすすめ",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 24.33
+    },
+    {
+      "query": "ダイキン s225ates w 口コミ",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "query": "室外機 冷えない",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
       "position": 8.33
     },
     {
-      "query": "ドレンホース 詰まり 確認",
+      "query": "空調機 仕組み",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 4
+      "position": 56.67
     },
     {
-      "query": "ドレンホースクリーナー",
+      "query": "部屋 焦げ臭い 濡れタオル",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 3
+      "position": 9.33
     },
     {
       "query": "アイリスオーヤマ エアコン 修理 電話",
@@ -236,20 +278,6 @@
       "impressions": 2,
       "ctr": 0,
       "position": 10.5
-    },
-    {
-      "query": "エアコン ドレンホース",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 3.5
-    },
-    {
-      "query": "エアコン ドレンホース どっち",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 7
     },
     {
       "query": "エアコン ドレンホース掃除 業者",
@@ -266,11 +294,39 @@
       "position": 30.5
     },
     {
+      "query": "エアコン 仕組み わかりやすく",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 36
+    },
+    {
+      "query": "エアコン 冷媒 仕組み",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 37
+    },
+    {
       "query": "エアコン 冷風でない",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 12
+    },
+    {
+      "query": "エアコン 右側 水漏れ",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 38.5
+    },
+    {
+      "query": "エアコン 大きさ",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 26
     },
     {
       "query": "エアコン 寝室",
@@ -280,6 +336,27 @@
       "position": 84.5
     },
     {
+      "query": "エアコン 急に冷え なくなっ た",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 78
+    },
+    {
+      "query": "エアコン 掃除 ドレンホース",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 32.5
+    },
+    {
+      "query": "エアコン 日本 いつから",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 10.5
+    },
+    {
       "query": "エアコン 普及 いつから",
       "clicks": 0,
       "impressions": 2,
@@ -287,18 +364,25 @@
       "position": 10
     },
     {
-      "query": "エアコン 歴史 年表",
+      "query": "エアコン 歴史",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 1
+      "position": 33
     },
     {
-      "query": "エアコンドレンホース",
+      "query": "エアコン 水 漏れ",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 3.5
+      "position": 94.5
+    },
+    {
+      "query": "エアコンホース掃除",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 23.5
     },
     {
       "query": "エアコンリモコン反応しない",
@@ -308,11 +392,67 @@
       "position": 82.5
     },
     {
+      "query": "エアコン室外機から水が出る",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "query": "エアコン歴史",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 36
+    },
+    {
+      "query": "クーラー仕組み",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 53.5
+    },
+    {
+      "query": "クーラー冷えない原因",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 76
+    },
+    {
+      "query": "ドレンホース 先端",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7.5
+    },
+    {
       "query": "ドレンホース 見当たらない",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 1
+    },
+    {
+      "query": "ドレンホース 詰まり 掃除",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 26.5
+    },
+    {
+      "query": "ドレンホース 詰まり 確認",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 5.5
+    },
+    {
+      "query": "ドレンホースとは",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8
     },
     {
       "query": "ドレンホースの掃除",
@@ -322,6 +462,13 @@
       "position": 36
     },
     {
+      "query": "ドレンホースクリーナー おすすめ",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7
+    },
+    {
       "query": "ドレンホース清掃",
       "clicks": 0,
       "impressions": 2,
@@ -329,11 +476,25 @@
       "position": 7.5
     },
     {
-      "query": "室外機 防振ゴム",
+      "query": "一人暮らしの6畳の部屋におすすめのエアコンを教えて",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 11.5
+      "position": 1
+    },
+    {
+      "query": "大昔のエアコン",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8.5
+    },
+    {
+      "query": "天井エアコン 水漏れ",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 39
     },
     {
       "query": "家庭用ルームエアコン",
@@ -343,11 +504,32 @@
       "position": 8
     },
     {
-      "query": "空調機 仕組み",
+      "query": "業務用エアコン リモコン 故障",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 62.5
+      "position": 20.5
+    },
+    {
+      "query": "防振ゴム",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "query": "1980",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "query": "1990年代 エアコン",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
     },
     {
       "query": "50年ぐらい前",
@@ -364,11 +546,18 @@
       "position": 6
     },
     {
-      "query": "elpa リモコン 反応 しない",
+      "query": "amazon エアコン ランキング",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 8
+      "position": 11
+    },
+    {
+      "query": "amazonでエアコンを買う",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 12
     },
     {
       "query": "elpa リモコン設定",
@@ -406,11 +595,25 @@
       "position": 3
     },
     {
+      "query": "エアコン の",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 59
+    },
+    {
       "query": "エアコン の リモコン が 反応 しない",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 89
+    },
+    {
+      "query": "エアコン の 水 漏れ",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 47
     },
     {
       "query": "エアコン のリモコンが反応しない",
@@ -420,11 +623,39 @@
       "position": 84
     },
     {
+      "query": "エアコン カタカタ音",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
+    },
+    {
       "query": "エアコン クリーニング ドレン ホース",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 58
+    },
+    {
+      "query": "エアコン ドレンホース",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "query": "エアコン ドレンホース つまり",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 30
+    },
+    {
+      "query": "エアコン ドレンホース どこ",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 25
     },
     {
       "query": "エアコン ドレンホース 掃除 業者",
@@ -434,11 +665,18 @@
       "position": 11
     },
     {
-      "query": "エアコン ドレンホース 詰まり 確認",
+      "query": "エアコン ドレンホース 詰まり",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 1
+      "position": 35
+    },
+    {
+      "query": "エアコン ドレンホース 詰まると どうなる",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
     },
     {
       "query": "エアコン ドレン詰まり解消",
@@ -446,6 +684,13 @@
       "impressions": 1,
       "ctr": 0,
       "position": 3
+    },
+    {
+      "query": "エアコン ホース 掃除",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 38
     },
     {
       "query": "エアコン メーカー 比較",
@@ -469,18 +714,18 @@
       "position": 80
     },
     {
+      "query": "エアコン リモコン 故障",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 57
+    },
+    {
       "query": "エアコン リモコンが効かない",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 80
-    },
-    {
-      "query": "エアコン 仕組み わかりやすく",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 62
     },
     {
       "query": "エアコン 仕組み 冷媒",
@@ -504,11 +749,25 @@
       "position": 39
     },
     {
-      "query": "エアコン 冷え ない",
+      "query": "エアコン 冷えない 原因",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 68
+      "position": 78
+    },
+    {
+      "query": "エアコン 冷えない 室外機",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 72
+    },
+    {
+      "query": "エアコン 冷房 仕組み",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 60
     },
     {
       "query": "エアコン 原理",
@@ -525,11 +784,25 @@
       "position": 8
     },
     {
-      "query": "エアコン 急に冷え なくなっ た",
+      "query": "エアコン 寝室 おすすめ",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 81
+      "position": 53
+    },
+    {
+      "query": "エアコン 排水 ホース つまり",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 33
+    },
+    {
+      "query": "エアコン 排水ホース 掃除",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 37
     },
     {
       "query": "エアコン 換気扇 冷えない",
@@ -539,11 +812,11 @@
       "position": 4
     },
     {
-      "query": "エアコン 昔 と今の違い",
+      "query": "エアコン 水 が 垂れる",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 11
+      "position": 17
     },
     {
       "query": "エアコン 水が出ない",
@@ -553,18 +826,18 @@
       "position": 3
     },
     {
-      "query": "エアコン 消費電力 推移",
+      "query": "エアコン 水漏れ 右側",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 4
+      "position": 17
     },
     {
-      "query": "エアコン 涼しくならない",
+      "query": "エアコン 水漏れ 左側",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 24
+      "position": 11
     },
     {
       "query": "エアコン 温度が下がらない",
@@ -574,6 +847,27 @@
       "position": 15
     },
     {
+      "query": "エアコン 畳数 目安",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 34
+    },
+    {
+      "query": "エアコン 買っては いけない 畳数",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 38
+    },
+    {
+      "query": "エアコン 送風口から水",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
       "query": "エアコン 逆止弁 必要か",
       "clicks": 0,
       "impressions": 1,
@@ -581,11 +875,18 @@
       "position": 3
     },
     {
-      "query": "エアコン 配管詰まり",
+      "query": "エアコン 部屋が冷えない 猛暑",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 3
+      "position": 17
+    },
+    {
+      "query": "エアコンが冷えない",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 67
     },
     {
       "query": "エアコンしくみ",
@@ -644,6 +945,13 @@
       "position": 60
     },
     {
+      "query": "エアコンの歴史",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 35
+    },
+    {
       "query": "エアコンの進化",
       "clicks": 0,
       "impressions": 1,
@@ -656,6 +964,20 @@
       "impressions": 1,
       "ctr": 0,
       "position": 21
+    },
+    {
+      "query": "エアコンドレンホースクリーナー",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 12
+    },
+    {
+      "query": "エアコンドレン掃除",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 20
     },
     {
       "query": "エアコン何畳",
@@ -672,11 +994,18 @@
       "position": 28
     },
     {
-      "query": "エアコン室外機から水が出る",
+      "query": "エアコン冷えない",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 3
+      "position": 39
+    },
+    {
+      "query": "エアコン室外機防振ゴム",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 22
     },
     {
       "query": "エアコン昔と今の違い",
@@ -707,18 +1036,25 @@
       "position": 56
     },
     {
-      "query": "キッチン エアコンおすすめ",
+      "query": "エアコン異音カタカタ",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 39
+      "position": 10
     },
     {
-      "query": "クーラーの歴史",
+      "query": "クーラー 仕組み",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 21
+      "position": 53
+    },
+    {
+      "query": "クーラーの仕組み",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 45
     },
     {
       "query": "ドレン",
@@ -728,18 +1064,18 @@
       "position": 3
     },
     {
-      "query": "ドレン ホース ない",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 43
-    },
-    {
       "query": "ドレン 管 排水管 違い",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 9
+    },
+    {
+      "query": "ドレンとは",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
     },
     {
       "query": "ドレンとは 建築",
@@ -756,18 +1092,18 @@
       "position": 11
     },
     {
-      "query": "ドレンホース おすすめ",
+      "query": "ドレンプラグ",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 25
+      "position": 3
     },
     {
-      "query": "ドレンホース 先端",
+      "query": "ドレンホース",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 6
+      "position": 1
     },
     {
       "query": "ドレンホース 掃除 業者",
@@ -777,20 +1113,6 @@
       "position": 1
     },
     {
-      "query": "ドレンホース 詰まり 掃除",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 43
-    },
-    {
-      "query": "ドレンホースから水が出ない",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
-    },
-    {
       "query": "ドレンホースから水が出ないと どうなる",
       "clicks": 0,
       "impressions": 1,
@@ -798,21 +1120,21 @@
       "position": 3
     },
     {
-      "query": "ドレンホースとは",
+      "query": "ドレンホースクリーナー",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 10
-    },
-    {
-      "query": "ドレンホースクリーナー ホームセンター",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 5
+      "position": 3
     },
     {
       "query": "ドレン管とは",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "query": "ドレン配管",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
@@ -854,18 +1176,25 @@
       "position": 1
     },
     {
-      "query": "冷蔵庫のドレンホースの場所",
+      "query": "冷房 仕組み",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 3
+      "position": 62
     },
     {
-      "query": "大昔のエアコン",
+      "query": "冷房の仕組み",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 8
+      "position": 48
+    },
+    {
+      "query": "冷房仕組み",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 52
     },
     {
       "query": "室外機 から水が出る",
@@ -875,11 +1204,11 @@
       "position": 3
     },
     {
-      "query": "室外機 冷えない",
+      "query": "室外機 ホース 掃除",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 7
+      "position": 20
     },
     {
       "query": "室外機 水平 ゴム",
@@ -890,6 +1219,13 @@
     },
     {
       "query": "室外機 水漏れ",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "query": "室外機水漏れ",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
@@ -917,18 +1253,25 @@
       "position": 1
     },
     {
+      "query": "昔 のエアコン 歴史",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "query": "昔エアコン",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
       "query": "昭和 エアコン",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 4
-    },
-    {
-      "query": "木造",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
     },
     {
       "query": "木造 6畳 エアコン",
@@ -945,13 +1288,6 @@
       "position": 8
     },
     {
-      "query": "業務用エアコン リモコン 故障",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 26
-    },
-    {
       "query": "業務用エアコン リモコン 液晶 映らない",
       "clicks": 0,
       "impressions": 1,
@@ -966,13 +1302,6 @@
       "position": 3
     },
     {
-      "query": "消費電力は",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 2
-    },
-    {
       "query": "空調 機 仕組み",
       "clicks": 0,
       "impressions": 1,
@@ -980,18 +1309,18 @@
       "position": 45
     },
     {
-      "query": "部屋 焦げ臭い 濡れタオル",
+      "query": "空調ドレン排水先",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 10
+      "position": 7
     },
     {
-      "query": "防振ゴム",
+      "query": "電気代",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 2
+      "position": 5
     },
     {
       "query": "音がなってる",
