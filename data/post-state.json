@@ -134,8 +134,13 @@
       "id": "hvac-career-start__safe-check",
       "articleSlug": "hvac-career-start",
       "postedAt": "2026-12-11T02:22:41.428Z"
+    },
+    {
+      "id": "smell-odor__safe-check",
+      "articleSlug": "smell-odor",
+      "postedAt": "2026-12-12T02:14:16.471Z"
     }
   ],
-  "cursor": 179,
-  "lastRunAt": "2026-12-11T02:22:41.428Z"
+  "cursor": 180,
+  "lastRunAt": "2026-12-12T02:14:16.471Z"
 }
