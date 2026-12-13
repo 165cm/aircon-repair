@@ -139,8 +139,13 @@
       "id": "smell-odor__safe-check",
       "articleSlug": "smell-odor",
       "postedAt": "2026-12-12T02:14:16.471Z"
+    },
+    {
+      "id": "cleaning-staff-career__safe-check",
+      "articleSlug": "cleaning-staff-career",
+      "postedAt": "2026-12-13T00:56:56.986Z"
     }
   ],
-  "cursor": 180,
-  "lastRunAt": "2026-12-12T02:14:16.471Z"
+  "cursor": 181,
+  "lastRunAt": "2026-12-13T00:56:56.986Z"
 }
