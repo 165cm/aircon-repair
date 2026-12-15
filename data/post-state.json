@@ -149,8 +149,13 @@
       "id": "how-aircon-works__quick-answer",
       "articleSlug": "how-aircon-works",
       "postedAt": "2026-12-14T00:36:56.151Z"
+    },
+    {
+      "id": "electric-bill-high__quick-answer",
+      "articleSlug": "electric-bill-high",
+      "postedAt": "2026-12-15T06:14:42.131Z"
     }
   ],
-  "cursor": 182,
-  "lastRunAt": "2026-12-14T00:36:56.151Z"
+  "cursor": 183,
+  "lastRunAt": "2026-12-15T06:14:42.131Z"
 }
