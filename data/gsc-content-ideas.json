@@ -1,36 +1,70 @@
 {
   "meta": {
     "siteUrl": "sc-domain:aircon-hokenshitsu.com",
-    "startDate": "2026-11-09",
-    "endDate": "2026-12-06",
-    "fetchedAt": "2026-12-08T06:59:30.479Z",
-    "generatedAt": "2026-12-08T06:59:30.705Z",
+    "startDate": "2026-11-16",
+    "endDate": "2026-12-13",
+    "fetchedAt": "2026-12-15T15:16:19.770Z",
+    "generatedAt": "2026-12-15T15:16:19.820Z",
     "minImpressions": 20,
     "articleCount": 31,
-    "ideaCount": 2
+    "ideaCount": 5
   },
   "ideas": [
     {
       "type": "new",
       "query": "エアコン ldk",
-      "impressions": 31,
+      "impressions": 39,
       "clicks": 2,
-      "ctr": 0.0645,
-      "position": 6.52,
+      "ctr": 0.0513,
+      "position": 6.79,
       "suggestedCategory": "symptom",
-      "score": 44
+      "score": 55
     },
     {
       "type": "rewrite",
       "query": "elpa エアコンリモコン 反応 しない",
-      "impressions": 32,
+      "impressions": 42,
       "clicks": 1,
-      "ctr": 0.0313,
-      "position": 7.97,
+      "ctr": 0.0238,
+      "position": 8.02,
       "matchedSlug": "remote-not-working",
       "matchedUrl": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
       "suggestedCategory": "symptom",
-      "score": 31
+      "score": 41
+    },
+    {
+      "type": "new",
+      "query": "ldk エアコン",
+      "impressions": 24,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6.38,
+      "suggestedCategory": "symptom",
+      "score": 36
+    },
+    {
+      "type": "rewrite",
+      "query": "エアコン ベッド 位置 6畳",
+      "impressions": 22,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.27,
+      "matchedSlug": "aircon-6jou-choose",
+      "matchedUrl": "https://aircon-hokenshitsu.com/articles/aircon-6jou-choose/",
+      "suggestedCategory": "buying",
+      "score": 22
+    },
+    {
+      "type": "rewrite",
+      "query": "エアコン ドレンホース 掃除",
+      "impressions": 20,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 27.6,
+      "matchedSlug": "aircon-cleaning-company-guide",
+      "matchedUrl": "https://aircon-hokenshitsu.com/articles/aircon-cleaning-company-guide/",
+      "suggestedCategory": "cleaning",
+      "score": 20
     }
   ]
 }
