@@ -154,8 +154,13 @@
       "id": "electric-bill-high__quick-answer",
       "articleSlug": "electric-bill-high",
       "postedAt": "2026-12-15T06:14:42.131Z"
+    },
+    {
+      "id": "drain-hose__quick-answer",
+      "articleSlug": "drain-hose",
+      "postedAt": "2026-12-16T04:10:08.546Z"
     }
   ],
-  "cursor": 183,
-  "lastRunAt": "2026-12-15T06:14:42.131Z"
+  "cursor": 184,
+  "lastRunAt": "2026-12-16T04:10:08.546Z"
 }
