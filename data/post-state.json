@@ -159,8 +159,13 @@
       "id": "drain-hose__quick-answer",
       "articleSlug": "drain-hose",
       "postedAt": "2026-12-16T04:10:08.546Z"
+    },
+    {
+      "id": "call-contractor__risk-warning",
+      "articleSlug": "call-contractor",
+      "postedAt": "2026-12-16T19:19:38.320Z"
     }
   ],
-  "cursor": 184,
-  "lastRunAt": "2026-12-16T04:10:08.546Z"
+  "cursor": 185,
+  "lastRunAt": "2026-12-16T19:19:38.320Z"
 }
