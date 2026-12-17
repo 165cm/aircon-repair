@@ -164,8 +164,13 @@
       "id": "call-contractor__risk-warning",
       "articleSlug": "call-contractor",
       "postedAt": "2026-12-16T19:19:38.320Z"
+    },
+    {
+      "id": "smell-odor__quick-answer",
+      "articleSlug": "smell-odor",
+      "postedAt": "2026-12-17T15:39:12.053Z"
     }
   ],
-  "cursor": 185,
-  "lastRunAt": "2026-12-16T19:19:38.320Z"
+  "cursor": 186,
+  "lastRunAt": "2026-12-17T15:39:12.053Z"
 }
