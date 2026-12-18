@@ -169,8 +169,13 @@
       "id": "smell-odor__quick-answer",
       "articleSlug": "smell-odor",
       "postedAt": "2026-12-17T15:39:12.053Z"
+    },
+    {
+      "id": "aircon-history__quick-answer",
+      "articleSlug": "aircon-history",
+      "postedAt": "2026-12-18T15:38:22.864Z"
     }
   ],
-  "cursor": 186,
-  "lastRunAt": "2026-12-17T15:39:12.053Z"
+  "cursor": 187,
+  "lastRunAt": "2026-12-18T15:38:22.864Z"
 }
