@@ -184,8 +184,13 @@
       "id": "aircon-8jou-choose__quick-answer",
       "articleSlug": "aircon-8jou-choose",
       "postedAt": "2026-12-20T15:05:10.297Z"
+    },
+    {
+      "id": "not-cooling__question-hook",
+      "articleSlug": "not-cooling",
+      "postedAt": "2026-12-21T18:41:15.377Z"
     }
   ],
-  "cursor": 189,
-  "lastRunAt": "2026-12-20T15:05:10.297Z"
+  "cursor": 190,
+  "lastRunAt": "2026-12-21T18:41:15.377Z"
 }
