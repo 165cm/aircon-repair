@@ -1,58 +1,74 @@
 {
   "meta": {
     "siteUrl": "sc-domain:aircon-hokenshitsu.com",
-    "startDate": "2026-11-16",
-    "endDate": "2026-12-13",
-    "fetchedAt": "2026-12-15T15:16:19.770Z"
+    "startDate": "2026-11-23",
+    "endDate": "2026-12-20",
+    "fetchedAt": "2026-12-22T02:34:00.250Z"
   },
   "rows": [
     {
-      "page": "https://aircon-hokenshitsu.com/articles/not-cooling/",
-      "query": "エアコン 冷えない",
+      "page": "https://aircon-hokenshitsu.com/articles/water-leak/",
+      "query": "エアコン 水漏れ",
       "clicks": 0,
-      "impressions": 61,
+      "impressions": 56,
       "ctr": 0,
-      "position": 37.67
+      "position": 15.93
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
       "query": "elpa エアコンリモコン 反応 しない",
-      "clicks": 1,
-      "impressions": 42,
-      "ctr": 0.0238,
-      "position": 8.02
+      "clicks": 0,
+      "impressions": 52,
+      "ctr": 0,
+      "position": 7.23
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/not-cooling/",
+      "query": "エアコン 冷えない",
+      "clicks": 0,
+      "impressions": 46,
+      "ctr": 0,
+      "position": 34.43
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-ldk-choose/",
       "query": "エアコン ldk",
       "clicks": 2,
-      "impressions": 39,
-      "ctr": 0.0513,
-      "position": 6.79
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/not-cooling/",
-      "query": "冷房 冷えない",
-      "clicks": 0,
-      "impressions": 33,
-      "ctr": 0,
-      "position": 65.42
+      "impressions": 38,
+      "ctr": 0.0526,
+      "position": 6.97
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
       "query": "エアコン 仕組み",
       "clicks": 0,
-      "impressions": 32,
+      "impressions": 35,
       "ctr": 0,
-      "position": 46.09
+      "position": 50.31
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/not-cooling/",
+      "query": "冷房 冷えない",
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 57
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/not-cooling/",
+      "query": "エアコン 冷え ない",
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 71.46
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-6jou-choose/",
       "query": "エアコン ベッド 位置 6畳",
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 19,
       "ctr": 0,
-      "position": 8.27
+      "position": 8.32
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-ldk-choose/",
@@ -60,55 +76,55 @@
       "clicks": 0,
       "impressions": 19,
       "ctr": 0,
-      "position": 5.63
+      "position": 4.53
     },
     {
-      "page": "https://aircon-hokenshitsu.com/articles/water-leak/",
-      "query": "エアコン 水漏れ",
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-ldk-choose/",
+      "query": "ldk16畳 エアコン",
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 19,
       "ctr": 0,
-      "position": 33.12
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/drain-hose-cleaning/",
-      "query": "エアコン ドレンホース 掃除",
-      "clicks": 0,
-      "impressions": 16,
-      "ctr": 0,
-      "position": 36.25
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/products/outdoor-vibration-pad/",
-      "query": "エアコン室外機 防 振 ゴム おすすめ",
-      "clicks": 0,
-      "impressions": 14,
-      "ctr": 0,
-      "position": 11.29
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/not-cooling/",
-      "query": "エアコン 冷え ない",
-      "clicks": 0,
-      "impressions": 13,
-      "ctr": 0,
-      "position": 68.08
+      "position": 7.53
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/not-cooling/",
       "query": "エアコン 冷房 効かない",
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 17,
       "ctr": 0,
-      "position": 22.45
+      "position": 18.41
     },
     {
-      "page": "https://aircon-hokenshitsu.com/articles/aircon-drain-pipe-identify/",
-      "query": "ドレン 配管 とは",
+      "page": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
+      "query": "elpa リモコン 反応 しない",
+      "clicks": 1,
+      "impressions": 15,
+      "ctr": 0.0667,
+      "position": 8.8
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/water-leak/",
+      "query": "エアコン 水 漏れ",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 14,
       "ctr": 0,
-      "position": 13
+      "position": 44.36
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/drain-hose-cleaning/",
+      "query": "エアコン ドレンホース 掃除",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 32.62
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/products/outdoor-vibration-pad/",
+      "query": "エアコン室外機 防 振 ゴム おすすめ",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 11.1
     },
     {
       "page": "https://aircon-hokenshitsu.com/by-size/",
@@ -119,20 +135,20 @@
       "position": 10.56
     },
     {
-      "page": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
-      "query": "elpa リモコン 反応 しない",
-      "clicks": 1,
-      "impressions": 8,
-      "ctr": 0.125,
-      "position": 9.5
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
-      "query": "エアコン 構造",
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
+      "query": "昔のエアコン",
       "clicks": 0,
       "impressions": 8,
       "ctr": 0,
-      "position": 36.25
+      "position": 10.88
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-ldk-choose/",
+      "query": "キッチン エアコンおすすめ",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 20.13
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/not-cooling/",
@@ -143,60 +159,68 @@
       "position": 20.25
     },
     {
-      "page": "https://aircon-hokenshitsu.com/articles/aircon-6jou-choose/",
-      "query": "6畳 ベッド 配置 エアコン",
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-ldk-size-guide/",
+      "query": "ldk 20畳 吹き抜け エアコン",
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 7.71
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
-      "query": "インバーターエアコン いつから",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 7.71
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
-      "query": "エアコン 歴史 年表",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 1
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
-      "query": "昔のエアコン",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 9
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
-      "query": "エアコン昔",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 12.67
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/aircon-ldk-choose/",
-      "query": "キッチン エアコンおすすめ",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 21.5
+      "position": 12
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-drain-pipe-identify/",
       "query": "ドレン付き排水管とは",
       "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 6.5
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
+      "query": "インバーターエアコン いつから",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 7.33
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
+      "query": "エアコン 歴史 年表",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/water-leak/",
+      "query": "エアコン 水漏れ 右側",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 27.5
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/basics/",
+      "query": "エアコン 部位",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 63.83
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-6jou-choose/",
+      "query": "6畳 ベッド 配置 エアコン",
+      "clicks": 0,
       "impressions": 5,
       "ctr": 0,
-      "position": 6.8
+      "position": 7.6
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-drain-pipe-identify/",
+      "query": "ドレン 配管 とは",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 13.2
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-ldk-size-guide/",
@@ -207,44 +231,60 @@
       "position": 9.2
     },
     {
-      "page": "https://aircon-hokenshitsu.com/articles/drain-hose-cleaning/",
-      "query": "ドレンホース 掃除",
+      "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
+      "query": "エアコン ドレンホース 掃除",
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
-      "position": 19.8
+      "position": 2.6
     },
     {
-      "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
-      "query": "エアコン 仕組み わかりやすく",
+      "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
+      "query": "ドレンホース 詰まり 確認",
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
-      "position": 54.4
+      "position": 5.8
     },
     {
-      "page": "https://aircon-hokenshitsu.com/articles/aircon-drain-pipe-identify/",
-      "query": "エアコン 隠蔽配管 見分け方",
+      "page": "https://aircon-hokenshitsu.com/articles/strange-noise/",
+      "query": "エアコン 音がする",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 31
+      "position": 24.2
     },
     {
-      "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
-      "query": "エアコンを買い替えると電気代は変わる？",
+      "page": "https://aircon-hokenshitsu.com/by-size/",
+      "query": "エアコン 大きさ",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 23.4
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-6jou-choose/",
+      "query": "一人暮らしの6畳の部屋におすすめのエアコンを教えて",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
       "position": 2
     },
     {
-      "page": "https://aircon-hokenshitsu.com/articles/aircon-ldk-size-guide/",
-      "query": "ldk 20畳 吹き抜け エアコン",
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
+      "query": "エアコン 昔と今の違い",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 8
+      "position": 9.25
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
+      "query": "エアコン昔",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 10.75
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-maker-compare/",
@@ -255,28 +295,12 @@
       "position": 32
     },
     {
-      "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
-      "query": "エアコン ドレンホース",
+      "page": "https://aircon-hokenshitsu.com/articles/drain-hose-cleaning/",
+      "query": "ドレンホース 掃除",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 4.25
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
-      "query": "エアコン ドレンホース 掃除",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 2.75
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
-      "query": "ドレンホース 詰まり 確認",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 5.5
+      "position": 17.75
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
@@ -287,6 +311,30 @@
       "position": 11.25
     },
     {
+      "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
+      "query": "エアコン 仕組み わかりやすく",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 52.5
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
+      "query": "エアコン 構造",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 32.25
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
+      "query": "空調機 仕組み",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 50.75
+    },
+    {
       "page": "https://aircon-hokenshitsu.com/articles/not-cooling/",
       "query": "室外機 冷えない",
       "clicks": 0,
@@ -295,28 +343,12 @@
       "position": 8
     },
     {
-      "page": "https://aircon-hokenshitsu.com/articles/strange-noise/",
-      "query": "エアコン 音がする",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 25
-    },
-    {
       "page": "https://aircon-hokenshitsu.com/articles/water-leak/",
-      "query": "エアコン 水 漏れ",
+      "query": "エアコン の 水 漏れ",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 92
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/water-leak/",
-      "query": "エアコン 水漏れ 右側",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 31.25
+      "position": 18
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/water-leak/",
@@ -324,7 +356,15 @@
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 9.5
+      "position": 9.25
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/by-size/",
+      "query": "エアコン 畳数 目安",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 38.25
     },
     {
       "page": "https://aircon-hokenshitsu.com/products/outdoor-vibration-pad/",
@@ -335,12 +375,12 @@
       "position": 11.75
     },
     {
-      "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
-      "query": "エアコン 昔と今の違い",
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-6jou-choose/",
+      "query": "6畳用 エアコン サイズ",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 8.67
+      "position": 13.33
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
@@ -351,20 +391,36 @@
       "position": 7.67
     },
     {
-      "page": "https://aircon-hokenshitsu.com/articles/drain-hose-cleaning/",
-      "query": "ドレンホース 詰まり 掃除",
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
+      "query": "昔 エアコン",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 34.33
+      "position": 9.67
     },
     {
-      "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
-      "query": "空調機 仕組み",
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
+      "query": "電気代",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 50.33
+      "position": 2.33
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
+      "query": "エアコン ドレンホース",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 4.33
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/not-cooling/",
+      "query": "エアコン 冷え が 悪い 原因",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 66.33
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/strange-noise/",
@@ -375,6 +431,14 @@
       "position": 38.67
     },
     {
+      "page": "https://aircon-hokenshitsu.com/articles/water-leak/",
+      "query": "エアコン ホース 水漏れ",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 14.33
+    },
+    {
       "page": "https://aircon-hokenshitsu.com/products/outdoor-vibration-pad/",
       "query": "エアコン 防振ゴム",
       "clicks": 0,
@@ -383,20 +447,20 @@
       "position": 20.67
     },
     {
-      "page": "https://aircon-hokenshitsu.com/articles/aircon-6jou-choose/",
-      "query": "一人暮らしの6畳の部屋におすすめのエアコンを教えて",
+      "page": "https://aircon-hokenshitsu.com/products/outdoor-vibration-pad/",
+      "query": "防振ゴム",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 1
+      "position": 7
     },
     {
-      "page": "https://aircon-hokenshitsu.com/articles/aircon-6jou-choose/",
-      "query": "寝室 エアコン おすすめ",
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-drain-pipe-identify/",
+      "query": "エアコン 隠蔽配管 見分け方",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 55.5
+      "position": 31
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-drain-pipe-identify/",
@@ -408,6 +472,14 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
+      "query": "1970 年代 エアコン",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 27
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
       "query": "エアコン 日本 いつから",
       "clicks": 0,
       "impressions": 2,
@@ -416,19 +488,19 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
-      "query": "エアコン 昔",
+      "query": "エアコン 昔 と今の違い",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 16
+      "position": 9
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
-      "query": "エアコン 普及 いつから",
+      "query": "エアコン昔と今の違い",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 10
+      "position": 8
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
@@ -463,14 +535,6 @@
       "position": 11.5
     },
     {
-      "page": "https://aircon-hokenshitsu.com/articles/aircon-maker-compare/",
-      "query": "エアコン ブランド",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 30.5
-    },
-    {
       "page": "https://aircon-hokenshitsu.com/articles/drain-hose-cleaning/",
       "query": "エアコン 掃除 ドレンホース",
       "clicks": 0,
@@ -496,11 +560,19 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/drain-hose-cleaning/",
-      "query": "ドレンホースの掃除",
+      "query": "ドレンホース 詰まり 掃除",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 36
+      "position": 30
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/drain-hose-cleaning/",
+      "query": "ドレンホースクリーナー 使い方",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 19
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/drain-hose-cleaning/",
@@ -528,19 +600,19 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
+      "query": "エアコン 室外機から水が出る",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
       "query": "エアコン室外機から水が出る",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 2.5
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
-      "query": "ドレンホース 先端",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 7.5
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
@@ -560,11 +632,11 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
-      "query": "エアコンの仕組み",
+      "query": "エアコン 空気 の 流れ",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 47.5
+      "position": 59.5
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
@@ -573,6 +645,14 @@
       "impressions": 2,
       "ctr": 0,
       "position": 31
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
+      "query": "エアコン仕組み",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 33
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
@@ -592,19 +672,19 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/not-cooling/",
-      "query": "エアコン 冷風でない",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 12
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/not-cooling/",
       "query": "エアコン 急に冷え なくなっ た",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 78
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/not-cooling/",
+      "query": "エアコン 涼しくない",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 19.5
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/not-cooling/",
@@ -632,6 +712,14 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
+      "query": "エアコン の リモコン が 反応 しない",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 46
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
       "query": "エアコン リモコン 効かない",
       "clicks": 0,
       "impressions": 2,
@@ -640,27 +728,19 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
-      "query": "エアコン リモコン 反応しない",
+      "query": "エアコン リモコン 壊れた",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 61.5
+      "position": 43.5
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
-      "query": "エアコンリモコン反応しない",
+      "query": "エアコン リモコン 故障",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 82.5
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
-      "query": "業務用エアコン リモコン 液晶 映らない",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 29.5
+      "position": 54
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/water-leak/",
@@ -669,6 +749,14 @@
       "impressions": 2,
       "ctr": 0,
       "position": 38.5
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/water-leak/",
+      "query": "エアコン 水が垂れる",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 5.5
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/water-leak/",
@@ -687,22 +775,6 @@
       "position": 54.5
     },
     {
-      "page": "https://aircon-hokenshitsu.com/by-size/",
-      "query": "エアコン 大きさ",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 26
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/by-size/",
-      "query": "エアコン 畳数 目安",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 36.5
-    },
-    {
       "page": "https://aircon-hokenshitsu.com/maker-contacts/",
       "query": "アイリスオーヤマ エアコン 修理 電話",
       "clicks": 0,
@@ -719,12 +791,28 @@
       "position": 35
     },
     {
-      "page": "https://aircon-hokenshitsu.com/products/outdoor-vibration-pad/",
-      "query": "防振ゴム",
+      "page": "https://aircon-hokenshitsu.com/products/drain-pump/",
+      "query": "ドレンホース おすすめ",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 8
+      "position": 13.5
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/products/drain-pump/",
+      "query": "ドレンホースクリーナー",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 11.5
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/products/outdoor-vibration-pad/",
+      "query": "室外機 防 振 ゴム どこに つける",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 24.5
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-drain-pipe-identify/",
@@ -736,6 +824,14 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-6jou-choose/",
+      "query": "エアコン ベッド 位置 おすすめ",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 29
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-6jou-choose/",
       "query": "エアコン 寝室 おすすめ",
       "clicks": 0,
       "impressions": 1,
@@ -744,11 +840,11 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-6jou-choose/",
-      "query": "木造 6畳 エアコン",
+      "query": "寝室 エアコン おすすめ",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 14
+      "position": 48
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-drain-pipe-identify/",
@@ -765,14 +861,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 1
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/aircon-drain-pipe-identify/",
-      "query": "ドレン管とは",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-drain-pipe-identify/",
@@ -832,11 +920,27 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
+      "query": "エアコン 普及 いつから",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
       "query": "エアコン 歴史",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 35
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
+      "query": "エアコンいくら",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
@@ -848,19 +952,11 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
-      "query": "エアコンの進化",
+      "query": "エアコンを買い替えると電気代は変わる？",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 10
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
-      "query": "エアコン昔と今の違い",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9
+      "position": 2
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
@@ -869,6 +965,14 @@
       "impressions": 1,
       "ctr": 0,
       "position": 9
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
+      "query": "クーラー 歴史",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 45
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
@@ -919,12 +1023,12 @@
       "position": 6
     },
     {
-      "page": "https://aircon-hokenshitsu.com/articles/aircon-history/",
-      "query": "電気代",
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-ldk-choose/",
+      "query": "ldk 20畳 吹き抜け エアコン",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 5
+      "position": 10
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-ldk-choose/",
@@ -941,6 +1045,22 @@
       "impressions": 1,
       "ctr": 0,
       "position": 1
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-ldk-choose/",
+      "query": "台所 エアコン 選び方",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 22
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/aircon-ldk-choose/",
+      "query": "吹き抜けあり",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-ldk-size-guide/",
@@ -968,27 +1088,11 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/aircon-maker-compare/",
-      "query": "ハイセンス",
+      "query": "エアコン ブランド",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 5
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/aircon-maker-compare/",
-      "query": "東芝とパナソニックのエアコン、どちらがおすすめですか？何を重視するかによって変わる場合は教えてください。",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/drain-hose-cleaning/",
-      "query": "エアコン クリーニング ドレン ホース",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 58
+      "position": 34
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/drain-hose-cleaning/",
@@ -1000,11 +1104,11 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/drain-hose-cleaning/",
-      "query": "エアコン ドレンホース 掃除 業者",
+      "query": "エアコン ドレン 掃除",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 11
+      "position": 58
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/drain-hose-cleaning/",
@@ -1016,27 +1120,11 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/drain-hose-cleaning/",
-      "query": "エアコン ドレンホース掃除 業者",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/drain-hose-cleaning/",
       "query": "エアコン ホース 掃除",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 38
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/drain-hose-cleaning/",
-      "query": "エアコンクリーニング ドレンホース",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 21
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/drain-hose-cleaning/",
@@ -1064,19 +1152,19 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/drain-hose-cleaning/",
-      "query": "ドレンホース 掃除 業者",
+      "query": "ドレンホースの掃除",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 36
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/drain-hose-cleaning/",
+      "query": "ドレンホースクリーナー",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 1
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/drain-hose-cleaning/",
-      "query": "ドレンホースクリーナー 使い方",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 11
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/drain-hose-cleaning/",
@@ -1085,6 +1173,22 @@
       "impressions": 1,
       "ctr": 0,
       "position": 20
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
+      "query": "エアコン つけ て ない の に 室外機から水",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
+      "query": "エアコン ドレインホース",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
@@ -1112,14 +1216,6 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
-      "query": "エアコン ドレン詰まり解消",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
       "query": "エアコン 排水 ホース つまり",
       "clicks": 0,
       "impressions": 1,
@@ -1136,27 +1232,19 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
+      "query": "エアコン 水漏れ ドレンホース",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 20
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
       "query": "エアコン 送風口から水",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 2
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
-      "query": "エアコン 逆止弁 必要か",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
-      "query": "エアコンドレンホース 掃除",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
@@ -1216,23 +1304,23 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
+      "query": "ドレンホース",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
+      "query": "ドレンホース 先端",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
       "query": "ドレンホース 掃除",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
-      "query": "ドレンホースから水が出ないと どうなる",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
-      "query": "ドレンホースクリーナー",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
@@ -1256,6 +1344,14 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
+      "query": "室外機 から水が出る",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
       "query": "室外機 ホース ボロボロ",
       "clicks": 0,
       "impressions": 1,
@@ -1264,11 +1360,11 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
-      "query": "室外機 水漏れ",
+      "query": "室外機から水",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 3
+      "position": 2
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/drain-hose/",
@@ -1293,14 +1389,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 48
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
-      "query": "エアコン 仕組み 冷媒",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 57
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
@@ -1360,11 +1448,19 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
-      "query": "エアコンしくみ",
+      "query": "エアコンのしくみ",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 51
+      "position": 64
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
+      "query": "エアコンの仕組み",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 45
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
@@ -1376,27 +1472,11 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
-      "query": "エアコンの構造",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 60
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
       "query": "エアコン室外機構造",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 63
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
-      "query": "エアコン構造",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 56
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
@@ -1424,6 +1504,14 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
+      "query": "冷房 原理",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 66
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
       "query": "冷房の仕組み",
       "clicks": 0,
       "impressions": 1,
@@ -1447,6 +1535,22 @@
       "position": 62
     },
     {
+      "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
+      "query": "空調 機 仕組み",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 46
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/how-aircon-works/",
+      "query": "空調機の仕組み",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 52
+    },
+    {
       "page": "https://aircon-hokenshitsu.com/articles/not-cooling/",
       "query": "エアコン 冷えない 原因",
       "clicks": 0,
@@ -1456,19 +1560,19 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/not-cooling/",
-      "query": "エアコン 涼しくない",
+      "query": "エアコン 冷風でない",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 29
+      "position": 13
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/not-cooling/",
-      "query": "エアコン 温度が下がらない",
+      "query": "エアコン 外気温が低いと冷えない",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 15
+      "position": 11
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/not-cooling/",
@@ -1496,38 +1600,6 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
-      "query": "elpa リモコン設定",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 4
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
-      "query": "rc 38ac le リモコン 反応 しない",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 21
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
-      "query": "エアコン の リモコン が 反応 しない",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 89
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
-      "query": "エアコン のリモコンが反応しない",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 84
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
       "query": "エアコン リモコン 反応 しない",
       "clicks": 0,
       "impressions": 1,
@@ -1536,19 +1608,11 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
-      "query": "エアコン リモコン 壊れた",
+      "query": "エアコン リモコン 反応しない",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 38
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
-      "query": "エアコン リモコン 故障",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 57
+      "position": 43
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
@@ -1568,27 +1632,19 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
-      "query": "エアコンのリモコンが反応しない",
+      "query": "エアコンのリモコンが壊れたら",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 82
+      "position": 49
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
-      "query": "エアコンのリモコン効かない",
+      "query": "エアコンリモコン壊れたら",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 85
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
-      "query": "リモコン elpa",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 4
+      "position": 47
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
@@ -1600,11 +1656,11 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
-      "query": "汎用リモコン",
+      "query": "業務用エアコン リモコン 液晶 映らない",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 3
+      "position": 29
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/strange-noise/",
@@ -1623,36 +1679,12 @@
       "position": 10
     },
     {
-      "page": "https://aircon-hokenshitsu.com/articles/strange-noise/",
-      "query": "音がなってる",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 4
-    },
-    {
       "page": "https://aircon-hokenshitsu.com/articles/water-leak/",
       "query": "エアコン から 水 が 垂れる",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 22
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/water-leak/",
-      "query": "エアコン の 水 漏れ",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 47
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/articles/water-leak/",
-      "query": "エアコン ホース 水漏れ",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 12
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/water-leak/",
@@ -1664,11 +1696,19 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/water-leak/",
-      "query": "エアコン 水が垂れる",
+      "query": "エアコン 水 垂れる",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 6
+      "position": 14
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/water-leak/",
+      "query": "エアコン 水漏れ 原因",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/water-leak/",
@@ -1685,6 +1725,14 @@
       "impressions": 1,
       "ctr": 0,
       "position": 32
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/articles/water-leak/",
+      "query": "エアコン水漏れ",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
     },
     {
       "page": "https://aircon-hokenshitsu.com/articles/water-leak/",
@@ -1719,12 +1767,28 @@
       "position": 71
     },
     {
+      "page": "https://aircon-hokenshitsu.com/basics/",
+      "query": "エアコン 構造 図解",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 83
+    },
+    {
       "page": "https://aircon-hokenshitsu.com/by-size/",
       "query": "エアコン 何 畳 用",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 90
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/by-size/",
+      "query": "エアコン 畳数 選び方",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 29
     },
     {
       "page": "https://aircon-hokenshitsu.com/by-size/",
@@ -1741,6 +1805,22 @@
       "impressions": 1,
       "ctr": 0,
       "position": 13
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/maker-contacts/",
+      "query": "修理センター",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/products/daikin-e-10tatami-s285ates/",
+      "query": "ダイキン s285ates-w",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 28
     },
     {
       "page": "https://aircon-hokenshitsu.com/products/daikin-e-10tatami-s285ates/",
@@ -1768,27 +1848,19 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/products/drain-pump/",
-      "query": "ドレンホース おすすめ",
+      "query": "ドレンホースクリーナー 使い方",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 12
+      "position": 7
     },
     {
       "page": "https://aircon-hokenshitsu.com/products/drain-pump/",
-      "query": "ドレンホースクリーナー",
+      "query": "画像で説明して",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 22
-    },
-    {
-      "page": "https://aircon-hokenshitsu.com/products/drain-pump/",
-      "query": "ドレンホースクリーナー おすすめ",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6
+      "position": 1
     },
     {
       "page": "https://aircon-hokenshitsu.com/products/outdoor-vibration-pad/",
@@ -1800,6 +1872,14 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/products/outdoor-vibration-pad/",
+      "query": "エアコン 人気",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/products/outdoor-vibration-pad/",
       "query": "エアコン室外機防振ゴム",
       "clicks": 0,
       "impressions": 1,
@@ -1808,11 +1888,27 @@
     },
     {
       "page": "https://aircon-hokenshitsu.com/products/outdoor-vibration-pad/",
-      "query": "ベランダ",
+      "query": "室外機 防 振 ゴム 効果なし",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 3
+      "position": 36
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/products/outdoor-vibration-pad/",
+      "query": "室外機 防振ゴム おすすめ",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 14
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/products/outdoor-vibration-pad/",
+      "query": "室外機 防振ゴム どこにつける",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 43
     },
     {
       "page": "https://aircon-hokenshitsu.com/products/outdoor-vibration-pad/",
@@ -1821,6 +1917,14 @@
       "impressions": 1,
       "ctr": 0,
       "position": 1
+    },
+    {
+      "page": "https://aircon-hokenshitsu.com/products/outdoor-vibration-pad/",
+      "query": "防振ゴム おすすめ",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
     }
   ]
 }

@@ -1,36 +1,48 @@
 {
   "meta": {
     "siteUrl": "sc-domain:aircon-hokenshitsu.com",
-    "startDate": "2026-11-16",
-    "endDate": "2026-12-13",
-    "fetchedAt": "2026-12-15T15:16:19.770Z",
-    "generatedAt": "2026-12-15T15:16:19.820Z",
+    "startDate": "2026-11-23",
+    "endDate": "2026-12-20",
+    "fetchedAt": "2026-12-22T02:34:00.250Z",
+    "generatedAt": "2026-12-22T02:34:00.298Z",
     "minImpressions": 20,
     "articleCount": 31,
-    "ideaCount": 5
+    "ideaCount": 4
   },
   "ideas": [
     {
+      "type": "rewrite",
+      "query": "エアコン 水漏れ",
+      "impressions": 57,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 15.68,
+      "matchedSlug": "aircon-drain-pipe-identify",
+      "matchedUrl": "https://aircon-hokenshitsu.com/articles/aircon-drain-pipe-identify/",
+      "suggestedCategory": "basics",
+      "score": 57
+    },
+    {
       "type": "new",
       "query": "エアコン ldk",
-      "impressions": 39,
+      "impressions": 38,
       "clicks": 2,
-      "ctr": 0.0513,
-      "position": 6.79,
+      "ctr": 0.0526,
+      "position": 6.97,
       "suggestedCategory": "symptom",
-      "score": 55
+      "score": 54
     },
     {
       "type": "rewrite",
       "query": "elpa エアコンリモコン 反応 しない",
-      "impressions": 42,
-      "clicks": 1,
-      "ctr": 0.0238,
-      "position": 8.02,
+      "impressions": 52,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.23,
       "matchedSlug": "remote-not-working",
       "matchedUrl": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
       "suggestedCategory": "symptom",
-      "score": 41
+      "score": 52
     },
     {
       "type": "new",
@@ -38,33 +50,9 @@
       "impressions": 24,
       "clicks": 0,
       "ctr": 0,
-      "position": 6.38,
+      "position": 5.5,
       "suggestedCategory": "symptom",
       "score": 36
-    },
-    {
-      "type": "rewrite",
-      "query": "エアコン ベッド 位置 6畳",
-      "impressions": 22,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 8.27,
-      "matchedSlug": "aircon-6jou-choose",
-      "matchedUrl": "https://aircon-hokenshitsu.com/articles/aircon-6jou-choose/",
-      "suggestedCategory": "buying",
-      "score": 22
-    },
-    {
-      "type": "rewrite",
-      "query": "エアコン ドレンホース 掃除",
-      "impressions": 20,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 27.6,
-      "matchedSlug": "aircon-cleaning-company-guide",
-      "matchedUrl": "https://aircon-hokenshitsu.com/articles/aircon-cleaning-company-guide/",
-      "suggestedCategory": "cleaning",
-      "score": 20
     }
   ]
 }
