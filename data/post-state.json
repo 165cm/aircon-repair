@@ -199,8 +199,13 @@
       "id": "installation-cost__quick-answer",
       "articleSlug": "installation-cost",
       "postedAt": "2026-12-23T16:20:58.466Z"
+    },
+    {
+      "id": "water-leak__quick-answer",
+      "articleSlug": "water-leak",
+      "postedAt": "2026-12-24T16:11:15.920Z"
     }
   ],
-  "cursor": 192,
-  "lastRunAt": "2026-12-23T16:20:58.466Z"
+  "cursor": 193,
+  "lastRunAt": "2026-12-24T16:11:15.920Z"
 }
