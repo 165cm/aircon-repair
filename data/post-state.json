@@ -204,8 +204,13 @@
       "id": "water-leak__quick-answer",
       "articleSlug": "water-leak",
       "postedAt": "2026-12-24T16:11:15.920Z"
+    },
+    {
+      "id": "not-cooling__safe-check",
+      "articleSlug": "not-cooling",
+      "postedAt": "2026-12-25T16:17:50.824Z"
     }
   ],
-  "cursor": 193,
-  "lastRunAt": "2026-12-24T16:11:15.920Z"
+  "cursor": 194,
+  "lastRunAt": "2026-12-25T16:17:50.824Z"
 }
