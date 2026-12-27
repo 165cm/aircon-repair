@@ -214,8 +214,13 @@
       "id": "aircon-14jou-choose__question-hook",
       "articleSlug": "aircon-14jou-choose",
       "postedAt": "2026-12-26T15:33:16.475Z"
+    },
+    {
+      "id": "aircon-6jou-choose__quick-answer",
+      "articleSlug": "aircon-6jou-choose",
+      "postedAt": "2026-12-27T15:55:11.410Z"
     }
   ],
-  "cursor": 195,
-  "lastRunAt": "2026-12-26T15:33:16.475Z"
+  "cursor": 196,
+  "lastRunAt": "2026-12-27T15:55:11.410Z"
 }
