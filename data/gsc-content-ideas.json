@@ -1,58 +1,70 @@
 {
   "meta": {
     "siteUrl": "sc-domain:aircon-hokenshitsu.com",
-    "startDate": "2026-11-23",
-    "endDate": "2026-12-20",
-    "fetchedAt": "2026-12-22T02:34:00.250Z",
-    "generatedAt": "2026-12-22T02:34:00.298Z",
+    "startDate": "2026-11-30",
+    "endDate": "2026-12-27",
+    "fetchedAt": "2026-12-29T03:29:40.211Z",
+    "generatedAt": "2026-12-29T03:29:40.267Z",
     "minImpressions": 20,
     "articleCount": 31,
-    "ideaCount": 4
+    "ideaCount": 5
   },
   "ideas": [
     {
       "type": "rewrite",
       "query": "エアコン 水漏れ",
-      "impressions": 57,
+      "impressions": 69,
       "clicks": 0,
       "ctr": 0,
-      "position": 15.68,
+      "position": 18.7,
       "matchedSlug": "aircon-drain-pipe-identify",
       "matchedUrl": "https://aircon-hokenshitsu.com/articles/aircon-drain-pipe-identify/",
       "suggestedCategory": "basics",
-      "score": 57
-    },
-    {
-      "type": "new",
-      "query": "エアコン ldk",
-      "impressions": 38,
-      "clicks": 2,
-      "ctr": 0.0526,
-      "position": 6.97,
-      "suggestedCategory": "symptom",
-      "score": 54
+      "score": 69
     },
     {
       "type": "rewrite",
       "query": "elpa エアコンリモコン 反応 しない",
-      "impressions": 52,
+      "impressions": 65,
       "clicks": 0,
       "ctr": 0,
-      "position": 7.23,
+      "position": 7.71,
       "matchedSlug": "remote-not-working",
       "matchedUrl": "https://aircon-hokenshitsu.com/articles/remote-not-working/",
       "suggestedCategory": "symptom",
-      "score": 52
+      "score": 65
+    },
+    {
+      "type": "new",
+      "query": "エアコン ldk",
+      "impressions": 44,
+      "clicks": 3,
+      "ctr": 0.0682,
+      "position": 5.89,
+      "suggestedCategory": "symptom",
+      "score": 61
     },
     {
       "type": "new",
       "query": "ldk エアコン",
-      "impressions": 24,
+      "impressions": 26,
       "clicks": 0,
       "ctr": 0,
-      "position": 5.5,
+      "position": 4.96,
       "suggestedCategory": "symptom",
-      "score": 36
+      "score": 39
+    },
+    {
+      "type": "rewrite",
+      "query": "ldk16畳 エアコン",
+      "impressions": 23,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.39,
+      "matchedSlug": "aircon-6jou-choose",
+      "matchedUrl": "https://aircon-hokenshitsu.com/articles/aircon-6jou-choose/",
+      "suggestedCategory": "buying",
+      "score": 23
     }
   ]
 }
