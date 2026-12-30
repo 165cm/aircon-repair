@@ -229,8 +229,13 @@
       "id": "drain-hose__question-hook",
       "articleSlug": "drain-hose",
       "postedAt": "2026-12-29T16:58:47.786Z"
+    },
+    {
+      "id": "installation-cost__safe-check",
+      "articleSlug": "installation-cost",
+      "postedAt": "2026-12-30T16:51:20.635Z"
     }
   ],
-  "cursor": 198,
-  "lastRunAt": "2026-12-29T16:58:47.786Z"
+  "cursor": 199,
+  "lastRunAt": "2026-12-30T16:51:20.635Z"
 }
