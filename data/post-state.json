@@ -234,8 +234,13 @@
       "id": "installation-cost__safe-check",
       "articleSlug": "installation-cost",
       "postedAt": "2026-12-30T16:51:20.635Z"
+    },
+    {
+      "id": "call-contractor__safe-check",
+      "articleSlug": "call-contractor",
+      "postedAt": "2026-12-31T17:00:03.254Z"
     }
   ],
-  "cursor": 199,
-  "lastRunAt": "2026-12-30T16:51:20.635Z"
+  "cursor": 200,
+  "lastRunAt": "2026-12-31T17:00:03.254Z"
 }
