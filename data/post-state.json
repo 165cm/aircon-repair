@@ -239,8 +239,13 @@
       "id": "call-contractor__safe-check",
       "articleSlug": "call-contractor",
       "postedAt": "2026-12-31T17:00:03.254Z"
+    },
+    {
+      "id": "installation-cost__question-hook",
+      "articleSlug": "installation-cost",
+      "postedAt": "2027-01-01T17:09:19.045Z"
     }
   ],
-  "cursor": 200,
-  "lastRunAt": "2026-12-31T17:00:03.254Z"
+  "cursor": 201,
+  "lastRunAt": "2027-01-01T17:09:19.045Z"
 }
